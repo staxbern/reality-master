@@ -1,0 +1,15 @@
+# Reality-Мастер
+
+> Бесплатный генератор конфигов VLESS Reality для Xray: ключи, install.sh, ссылка vless://, QR-код и outbound sing-box.
+
+## Генератор
+- [Reality-Мастер](https://staxbern.github.io/reality-master/)
+
+## Гайды
+- [Как настроить VLESS Reality на VPS за 5 минут](https://staxbern.github.io/reality-master/kak-nastroit-vless-reality-na-vps.html): Пошаговая инструкция: VPS с Ubuntu, генератор конфигов Reality-Мастер, запуск install.sh, установка Xray и подключение клиента по ссылке vless:// или QR-коду.
+- [VLESS Reality на Android: установка и подключение](https://staxbern.github.io/reality-master/vless-reality-android.html): Как импортировать ссылку vless:// или QR-код в v2rayNG, Hiddify или NekoBox на Android, включить туннель и исправить типичные ошибки.
+- [VLESS Reality на Windows: установка и подключение](https://staxbern.github.io/reality-master/vless-reality-windows.html): Как подключить VLESS Reality на Windows 10/11: установка v2rayN или Hiddify, импорт ссылки vless://, включение TUN и решение ошибок.
+- [VLESS Reality на iPhone и iPad](https://staxbern.github.io/reality-master/vless-reality-ios.html): Как импортировать VLESS Reality на iOS: приложения Streisand, FoXray и V2Box, сканирование QR-кода, подключение и типичные ошибки на iPhone.
+- [Белые списки и VLESS Reality: что важно знать](https://staxbern.github.io/reality-master/belye-spiski-vless-reality.html): Как работают белые списки у провайдеров, почему WireGuard и OpenVPN в них не проходят и почему VLESS Reality на 443-м порту остаётся рабочим вариантом.
+- [VLESS Reality или AmneziaWG: что выбрать](https://staxbern.github.io/reality-master/vless-reality-ili-amneziawg.html): Сравниваем VLESS Reality и AmneziaWG по скорости, устойчивости к DPI, работе в белых списках и сложности настройки. Что выбрать для телефона, дома и работы.
+- [VLESS Reality в sing-box и Hiddify](https://staxbern.github.io/reality-master/sing-box-vless-reality.html): Как добавить VLESS Reality в sing-box, Hiddify и NekoBox: готовый JSON outbound из генератора, ссылка vless://, проверка подключения и ошибки.
